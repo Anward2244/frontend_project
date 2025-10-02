@@ -6,7 +6,122 @@
 }
 html,body{
     font-family: "Inconsolata", sans-serif;
+    height: 100%;
 }
+
+/* nav-bar */
+.nav{
+    width: 100%;
+    height: 50px;
+    background-color: black;
+    display: flex;
+    justify-content:space-evenly;
+    overflow: hidden;
+    position: fixed;
+    z-index: +1;
+}
+.nav-items{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 8px 10%;
+    margin: 5px;
+    font-size: 15px;
+}
+.nav-items:hover{
+    background-color: #fff;
+    color: black;
+    cursor: pointer;
+}
+/* image */
+.image-container{
+    width: 100%;
+    height: 75%;
+    background-image: url(https://www.w3schools.com/w3images/coffeehouse.jpg);
+    background-position: center;
+    background-size: cover;
+    filter: grayscale(50%);
+    position: relative;
+}
+.text1{
+    position: absolute;
+    background-color: black;
+    color: white;
+    padding: 0px 5px;
+    margin: 10px 15px;
+    bottom: 0;
+}
+.text2{
+    position: absolute;
+    text-align: center;
+    top: 25%;
+    left: 40%;
+    font-size:90px;
+    color: white;
+}
+.text3{
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    margin: 10px 15px;
+    color: white;
+}
+
+/* info */
+.all{
+    width: 100%;
+    justify-content: center;
+    display: flex;
+    justify-content: center;
+}
+.info{
+    width: 50%;
+    text-align: center;
+}
+
+
+/* about */
+.info>h5{
+    background-color: black;
+    color: white;
+    font-size: 18px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    padding: 2px 8px;
+    display: inline-flex;
+    margin-top: 60px;
+}
+.about>p{
+    margin-top: 50px;
+    text-align: justify;
+}
+
+/* note */
+.note{
+    width: 100%;
+    margin-top: 50px;
+    height: 100px;
+    display: flex;
+    background-color: #f1f1f1;
+}
+.note-content{
+    width: 100%;
+    border-left: 5px solid #ccc;
+    padding: 10px 15px;
+    text-align: justify;
+}
+/* image */
+.image-container2>img{
+    margin-top: 50px;
+    width: 100%;
+    filter: grayscale(70%);
+}
+.image-container2>p{
+    margin-top: 10px;
+    text-align: justify;
+}
+
+/* menu */
 .total{
     margin-top: 50px;
 }
@@ -16,35 +131,31 @@ input[type="radio"]{
 }
 
 .buttons{
-    width: 50%;
+    width: 100%;
     background-color: white;
     height: 40px;
-    padding: 10px 0px;
+    padding: 5px 0px;
+    display: flex;
+    justify-content: space-evenly;
     box-shadow: 0px 2px 5px 0px rgba(0,0,0,0.16), 0px 2px 10px 0px rgba(0,0,0,0.12);
 }
 label{
     background-color: white; 
-    padding: 10px 150px; 
+    padding: 5px 20%; 
     cursor: pointer; 
 }
 
 .buttons>label:hover{
     background-color: gray;
-}
-/* #eat:hover + .buttons>.food button {
-    background-color: gray;
+    color: white;
 }
 
-#drink:hover + .buttons>.food-button {
-    background-color: gray;
-} */
 
 .click{
-    /* background-color: chocolate; */
-    width: 50%;
+    width: 100%;
     height: 600px;
     position: relative;
-    margin-top: 10px;
+    margin-top: 1px;
     box-shadow: 0px 2px 5px 0px rgba(0,0,0,0.16), 0px 2px 10px 0px rgba(0,0,0,0.12);
 }
 
@@ -74,4 +185,86 @@ label{
 
 #drink:checked ~ .click #drink-content {
     display: block;
+}
+
+/* image2 */
+.info>img{
+    width: 100%;
+    margin-top: 50px;
+    filter: grayscale(70%)
+}
+
+/* where to find us */
+.where-content{
+    width: 100%;
+}
+
+.where-content>p{
+    margin-top: 50px;
+    text-align: justify;
+}
+.where-content>img{
+    width: 100%;
+    filter: grayscale(70%);
+    margin: 10px 0px;
+}
+
+.highlight-text{
+    width: 100%;
+    text-align: justify;
+}
+#highlight{
+    background-color:black;
+    color:white;
+    padding: 2px 5px;
+}
+
+/* reserve inputs */
+.inputs{
+    width: 100%;
+}
+
+.inputs>input{
+    width: 100%;
+    border: 1px solid #c0c0c0;
+    padding: 16px 8px;
+    margin: 10px 0px;
+}
+
+.inputs>p{
+    display: flex;
+    justify-content: left;
+}
+.inputs>p>button{
+    background-color: black;
+    color: white;
+    padding: 12px 16px;
+    border: 0px;
+}
+
+.inputs>p>button:hover{
+    cursor: pointer;
+    background-color: #ccc;
+    color: black;
+}
+
+/* footer */
+.footer{
+    width: 100%;
+    height: 25%;
+    background-color: #f1f1f1;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.footer>a{
+    margin-left: 8px;
+    color: black;
+}
+
+.footer>a:hover{
+    color: green;
 }
